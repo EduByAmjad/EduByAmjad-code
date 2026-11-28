@@ -1,0 +1,56 @@
+
+Income range, monthly, yearly
+{400,6500}*12
+Three groups
+Ranges of Income
+{800-400,5000-800,6500-5000}
+Marginal Propensity to Consume (MPC)
+Marginal Propensity to Save (MPS)
+MPC=DecimalForm[{RandomReal[{.95,1}],RandomReal[{.8,.95}],RandomReal[{.6,.8}]},{3,2}]
+MPC=First[MPC];
+MPS=DecimalForm[1-MPC,{3,2}]
+Sample size
+n=50000
+Three groups
+Ranges of Income
+rangesIncome={{400,800},{800,5000},{5000,6500}}
+nPercent={.2,.6,.2}
+nPart=n*nPercent
+income=Table[RandomInteger[rangesIncome[[i]],nPart[[i]]],{i,3}];
+Length[income]
+Table[Length[income[[i]]],{i,3}]
+income=Flatten[income];
+Length[income]
+Table[income[[i]],{i,10}]
+rangesIncome[[1]]
+Table[income[[i]],{i,10000+1,10000+10}]
+rangesIncome[[2]]
+Table[income[[i]],{i,40000+1,40000+10}]
+rangesIncome[[3]]
+income
+income=Table[RandomInteger[rangesIncome[[i]],nPart[[i]]],{i,3}];
+income=Flatten[income];
+Table[income[[i]],{i,10}]
+rangesIncome[[1]]
+Table[income[[i]],{i,10000+1,10000+10}]
+rangesIncome[[2]]
+Table[income[[i]],{i,40000+1,40000+10}]
+rangesIncome[[3]]
+consumption
+Random MPC for fifty thousand  households
+RandomMPCgroup1:=RandomReal[{.95,1}]
+{RandomMPCgroup1,RandomMPCgroup1,RandomMPCgroup1}
+RandomMPCgroup2:=RandomReal[{.8,.95}]
+{RandomMPCgroup2,RandomMPCgroup2,RandomMPCgroup2}
+RandomMPCgroup3:=RandomReal[{.6,.8}]
+{RandomMPCgroup3,RandomMPCgroup3,RandomMPCgroup3}
+consumption=Flatten[{Table[RandomMPCgroup1*income[[i]],{i,10000}],Table[RandomMPCgroup2*income[[i]],{i,10000+1,40000}],Table[RandomMPCgroup3*income[[i]],{i,40000+1,50000}]}];
+Length[consumption]
+Table[{income[[i]],consumption[[i]]},{i,10}]
+Table[{income[[i]],consumption[[i]]},{i,10000+1,10000+10}]
+Table[{income[[i]],consumption[[i]]},{i,40000+1,40000+10}]
+Dynamic Random Functions
+income=Flatten[Table[RandomInteger[rangesIncome[[i]],nPart[[i]]],{i,3}]]
+consumption=Flatten[{Table[RandomMPCgroup1*income[[i]],{i,10000}],Table[RandomMPCgroup2*income[[i]],{i,10000+1,40000}],Table[RandomMPCgroup3*income[[i]],{i,40000+1,50000}]}]
+n
+Table[{income[[i]],consumption[[i]]},{i,n}]
