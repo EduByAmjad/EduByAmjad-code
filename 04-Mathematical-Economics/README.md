@@ -18,5 +18,4 @@ Mathematica code, simulations and datasets for EduByAmjad Mathematical Economics
 3. Open it in Mathematica and run it while you watch
 ## ===========================
 1. **Eigenvectors & Eigenvalues Explained** - [Watch on YouTube](https://youtu.be/jsxSOfUE9fI)
-- Code: - `eigenvectors-eigenvalues-example.nb` - Animate and draw graphs showing eigenvectors and economic dynamics;
-        `eigenvectors-eigenvalues-example.txt` - Same code in plain text, if you don't have Mathematica
+- Code: - `eigenvectors-eigenvalues-example.nb` - Animate and draw graphs showing eigenvectors and economic dynamics; `eigenvectors-eigenvalues-example.txt` - Same code in plain text, if you don't have Mathematica
