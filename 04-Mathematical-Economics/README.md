@@ -19,3 +19,6 @@ Mathematica code, simulations and datasets for EduByAmjad Mathematical Economics
 ## ===========================
 1. **Eigenvectors & Eigenvalues Explained** - [Watch on YouTube](https://youtu.be/jsxSOfUE9fI)
 - Code: - `eigenvectors-eigenvalues-example.nb` - Animate and draw graphs showing eigenvectors and economic dynamics; `eigenvectors-eigenvalues-example.txt` - Same code in plain text, if you don't have Mathematica
+
+2. **Why Consumer Surplus Changes with Discrete Demand (Step-by-Step Visual Explanation in Mathematica)** - [Watch on YouTube]([https://youtu.be/CkHixkK1pfM]
+- Code: - `Why_Consumer_Surplus_Changes_with_Discrete_Demand_(Step-by-Step_Visual_Explanation_in_Mathematica).nb` - `Why_Consumer_Surplus_Changes_with_Discrete_Demand_(Step-by-Step_Visual_Explanation_in_Mathematica).txt` - Same code in plain text, if you don't have Mathematica 
