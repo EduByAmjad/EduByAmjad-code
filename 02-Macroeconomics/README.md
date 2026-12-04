@@ -8,4 +8,4 @@ Mathematica code, simulations and datasets for EduByAmjad Macroeconomics videos.
 - Cambridge A-Level Economics 9708
 - University Macroeconomics
 
-Playlist: https://www.youtube.com/@EduByAmjadOfficial
+Playlist: https://www.youtube.com/playlist?list=PLMh3bB960ABWrK-ez-dQs67un2_c4ZRT3
