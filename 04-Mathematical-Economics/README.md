@@ -7,7 +7,7 @@ Mathematica code, simulations and datasets for EduByAmjad Mathematical Economics
 - Econometrics & Optimization
 - Also useful for AP, IB & A-Level Economics students who want the math behind the graphs
 
-**Playlist:** https://www.youtube.com/@EduByAmjadOfficial
+**Playlist:** (https://www.youtube.com/playlist?list=PLMh3bB960ABWl-qjAm9NQclUgwcdKB3bI)
 
 ## 🎥 Videos in This Course
 
